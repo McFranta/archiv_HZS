@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sestava na skenování negativů</title>
+<meta name="claude:search" content="Nacenění fotografické sestavy pro digitalizaci negativů fotoaparátem, pro negativy do 18x24 cm. Každá položka má obrázek, zdůvodnění, cenu v Kč a odkazy na obchody, nahoře je celková cena setu. Další záložky nacení focení evidenčních knih, příslušenství na čištění, archivní obaly a krabice, notebook, monitor a zálohy 3-2-1 a porovnávají software na snímání, převod negativů a úpravy s cenami, pro a proti, a popisuje propojení Clauda s Lightroomem a Photoshopem. Čistý šedobílý design se záložkami.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root,:root[data-theme]{color-scheme:light;--bg:#ffffff;--card:#ffffff;--soft:#f2f2f2;--line:#e2e2e2;--ink:#0e0e0e;--mid:#4d4d4d;--low:#8c8c8c;--sh:0 1px 2px rgba(0,0,0,.04);--sh2:0 6px 24px rgba(0,0,0,.08)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.k,.kick,.tag,.pc h4,.role,.tabs button,.est{font-family:Montserrat,Inter,sans-serif;text-transform:uppercase;letter-spacing:.22em;font-size:11px;font-weight:600}
+header{background:#0b0b0b;color:#fff;position:relative;overflow:hidden;
+ background-image:radial-gradient(ellipse 60% 90% at 78% 40%,rgba(255,255,255,.22),transparent 60%),radial-gradient(ellipse 30% 50% at 70% 60%,rgba(255,255,255,.12),transparent 70%),radial-gradient(circle at 20% 120%,rgba(255,255,255,.06),transparent 50%)}
+header .in{max-width:1240px;margin:0 auto;padding:clamp(56px,10vw,120px) 20px clamp(56px,9vw,110px);position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.9fr);gap:24px;align-items:center}
+header .art{color:rgba(255,255,255,.55)}
+header .art svg{width:100%;height:auto;max-height:320px;filter:drop-shadow(0 0 30px rgba(255,255,255,.15))}
+header .art{display:flex;justify-content:center;align-items:center;background:radial-gradient(closest-side,rgba(255,255,255,.28),rgba(255,255,255,.08) 60%,transparent);border-radius:50%}
+header .art img{width:100%;max-width:440px;max-height:440px;object-fit:contain;filter:drop-shadow(0 0 1px rgba(255,255,255,.55)) drop-shadow(0 0 24px rgba(255,255,255,.18))}
+.kick{color:#bdbdbd;display:block;margin-bottom:22px}
+.znak{display:block;height:120px;width:auto;margin:0 0 28px;filter:drop-shadow(0 2px 6px rgba(0,0,0,.5))}
+h1{font-family:Montserrat,Inter,sans-serif;font-size:clamp(26px,4.4vw,52px);line-height:1.02;font-weight:800;text-transform:uppercase;letter-spacing:-.01em;margin:0 0 22px}
+.lead{color:#bdbdbd;max-width:56ch;margin:0;font-size:15px}
+body>header{background:linear-gradient(90deg,rgba(11,11,11,.75),rgba(11,11,11,.25) 45%,transparent 62%),url(img/hero-bg.jpg) 72% 100%/cover no-repeat,#0b0b0b}
+body>header .art{visibility:hidden}
+body>header .dots{display:none}
+@media(max-width:760px){body>header{background:linear-gradient(90deg,rgba(11,11,11,.88),rgba(11,11,11,.55)),url(img/hero-bg.jpg) 78% 100%/cover no-repeat,#0b0b0b}}
+header .dots{position:absolute;left:20px;top:50%;display:flex;flex-direction:column;gap:6px}
+header .dots i{width:3px;height:3px;background:#777;border-radius:50%}
+.tabbar{border-bottom:1px solid var(--line);position:sticky;top:0;background:#fff;z-index:5}
+.tabs{display:flex;gap:0;overflow-x:auto;max-width:1240px;margin:0 auto;padding:0 12px}
+.tabs button{flex:none;border:0;background:transparent;color:var(--low);padding:20px 14px 18px;min-height:44px;cursor:pointer;border-bottom:2px solid transparent}
+.tabs button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--ink)}
+.tabs button:focus-visible{outline:2px solid var(--ink);outline-offset:-2px}
+main{padding-top:56px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0;margin:0 0 72px;position:relative;box-shadow:var(--sh2)}
+.hero::before{content:'';position:absolute;left:-40px;right:-40px;top:50%;border-top:1px solid var(--line);z-index:-1}
+.hero.flip .total{order:2}
+.total{background:var(--soft);color:var(--ink);padding:clamp(28px,4vw,48px);display:flex;flex-direction:column;justify-content:space-between;gap:22px;position:relative}
+.total::after{content:'01.';position:absolute;left:clamp(28px,4vw,48px);bottom:18px;font:700 12px Montserrat,sans-serif;color:var(--ink)}
+.total .k{color:var(--low)}
+.total .v{font-family:Montserrat,Inter,sans-serif;font-size:clamp(38px,5.5vw,62px);font-weight:800;letter-spacing:-.02em;line-height:1;text-transform:uppercase}
+.total .s{font-size:14px;color:var(--mid);padding-bottom:22px;border-bottom:0}
+.total .s::before{content:'';display:block;width:48px;border-top:2px solid var(--ink);margin-bottom:16px}
+.sum,.rec{background:#0e0e0e;color:#e9e9e9;padding:clamp(28px,4vw,48px)}
+.sum h3,.rec h3{font-family:Montserrat,Inter,sans-serif;text-transform:uppercase;letter-spacing:.04em;font-weight:800;font-size:20px!important;color:#fff;margin:0 0 14px!important}
+.rec ol{margin:8px 0 0;padding-left:20px;color:#bdbdbd;font-size:15px}
+.rec li{margin:8px 0}.rec b{color:#fff}
+.rec a,.sum a{color:#fff}
+.bar{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr) auto;gap:10px;align-items:center;font-size:14px;margin:10px 0;color:#bdbdbd}
+.bar i{display:block;height:6px;background:#555}
+.bar.on i{background:#fff}
+.bar b{font-weight:700;white-space:nowrap;color:#fff}
+.note{font-size:13px;color:var(--low);margin-top:16px}
+.rec .note,.sum .note{color:#9a9a9a}
+.sechead{margin:0 0 28px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 18px;align-items:end}
+.sechead .k{color:var(--low);grid-column:1/-1}
+.sechead h2{font-family:Montserrat,Inter,sans-serif;font-size:clamp(24px,3.6vw,38px);font-weight:800;text-transform:uppercase;line-height:1.05;margin:0;grid-column:1/-1}
+.sechead hr{grid-column:1/-1;border:0;border-top:1px solid var(--line);margin:18px 0 0}
+.grid,.sw{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:14px;margin-bottom:64px}
+.sw{grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr))}
+.item{background:var(--card);border:1px solid var(--line);box-shadow:var(--sh);display:flex;flex-direction:column;transition:box-shadow .2s}
+.item:hover{box-shadow:var(--sh2)}
+.pic{background:#111;aspect-ratio:4/3;display:grid;place-items:center;color:#e6e6e6;background-image:radial-gradient(circle at 50% 45%,rgba(255,255,255,.14),transparent 65%)}
+.item:nth-child(3n+2) .pic{background:#ececec;color:#111;background-image:none}
+.pic.photo,.item:nth-child(3n+2) .pic.photo{background:#fff;background-image:none;border-bottom:1px solid var(--line)}
+.pic img{width:100%;height:100%;object-fit:contain;padding:6%;display:block}
+.pic.photo{position:relative;aspect-ratio:1/1}
+.pic.photo img{position:absolute;inset:0}
+.pic.photo{cursor:zoom-in}
+.lb{position:fixed;inset:0;z-index:100;background:rgba(255,255,255,.97);display:flex;align-items:center;justify-content:center;padding:56px 72px;animation:lbin .2s ease}
+.lb[hidden]{display:none}
+.lb img{max-width:100%;max-height:100%;object-fit:contain;box-shadow:0 6px 30px rgba(0,0,0,.12);background:#fff}
+.lb button{position:absolute;background:#fff;border:1px solid var(--line);color:#111;font-size:30px;line-height:1;width:48px;height:48px;border-radius:50%;cursor:pointer;box-shadow:var(--sh2)}
+.lb button:hover{background:#111;color:#fff}
+.lb-x{top:14px;right:14px}.lb-p{left:14px;top:50%;transform:translateY(-50%)}.lb-n{right:14px;top:50%;transform:translateY(-50%)}
+.lb-c{position:absolute;bottom:16px;left:0;right:0;text-align:center;font-size:13px;color:#555;letter-spacing:.1em}
+@keyframes lbin{from{opacity:0}to{opacity:1}}
+@media(max-width:760px){.lb{padding:64px 8px}.lb-p,.lb-n{top:auto;bottom:10px;transform:none}}
+.gal{display:flex;flex-wrap:wrap;gap:6px;padding:8px 10px 0}
+.gal button{flex:1 0 44px;max-width:72px;aspect-ratio:1;border:1px solid var(--line);background:#fff;padding:2px;cursor:pointer;min-height:44px}
+.gal button[aria-pressed=true]{border-color:var(--ink)}
+.gal img{width:100%;height:100%;object-fit:contain;display:block}
+.opt{display:flex;flex-direction:column;gap:6px;padding:12px 14px;background:var(--soft);font-size:14px;font-weight:600}
+.opt label{display:flex;gap:10px;align-items:center;min-height:32px;cursor:pointer}
+.opt input,.gopt input{width:18px;height:18px;accent-color:#FF6600}
+.opt label,.gopt label{border:1.5px solid #FFB98A;border-radius:999px;padding:4px 12px;background:#fff}
+.opt label:has(input:checked),.gopt label:has(input:checked){background:#FF6600;border-color:#FF6600;color:#fff}
+.opt label:has(input:checked) input,.gopt label:has(input:checked) input{accent-color:#fff}
+.cg details>summary{transition:padding .3s ease,border-color .3s ease;display:flex;align-items:center;gap:12px;cursor:pointer;list-style:none;padding:4px 0}
+.cg details>summary::-webkit-details-marker{display:none}
+.cg details>summary h3{margin:0;font:800 15px/1.2 Montserrat,Inter,sans-serif;text-transform:uppercase;letter-spacing:.02em;flex:1}
+.cg details>summary b{font-size:17px;white-space:nowrap}
+.cg details>summary::after{content:"";width:9px;height:9px;border-right:2px solid #111;border-bottom:2px solid #111;transform:rotate(45deg);margin:0 4px 4px 6px;transition:transform .2s}
+.cg details[open]>summary::after{transform:rotate(-135deg);margin-bottom:-4px}
+.cg details[open]>summary{border-bottom:1px solid #e5e5e5;padding-bottom:10px;margin-bottom:6px}
+.cg .cnt{font-size:12px;color:#777;font-weight:600;white-space:nowrap}
+.pic svg{width:56%;height:70%}
+.body{padding:20px 22px 22px;display:flex;flex-direction:column;gap:10px;flex:1}
+.tag{color:var(--low)}
+.item h2{font-family:Montserrat,Inter,sans-serif;font-size:17px;line-height:1.25;margin:0;font-weight:800;text-transform:uppercase;letter-spacing:.01em}
+.why{color:var(--mid);font-size:14.5px;margin:0}
+.foot{margin-top:auto;display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap;padding-top:14px;border-top:1px solid var(--line)}
+.price{font-family:Montserrat,Inter,sans-serif;font-size:24px;font-weight:800;letter-spacing:-.01em}
+.price small{display:block;font:400 12.5px Inter,sans-serif;color:var(--low);letter-spacing:0}
+.shops{display:flex;flex-wrap:wrap;gap:6px}
+.shops a{font-size:13px;font-weight:600;text-decoration:none;padding:9px 12px;min-height:36px;border:1px solid var(--ink);background:#fff;color:var(--ink)}
+.shops a:hover{background:var(--soft)}
+.shops a:first-child{background:var(--ink);color:#fff}
+.est{display:inline-block;font-size:9.5px;padding:3px 8px;background:var(--soft);color:var(--mid);margin-left:8px;vertical-align:middle;letter-spacing:.15em}
+.pc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;font-size:14px}
+.pc h4{margin:0 0 6px;color:var(--low)}
+.pc ul{margin:0;padding-left:16px;color:var(--mid)}
+.pc li{margin:3px 0}
+.role{display:inline-block;font-size:9.5px;padding:4px 8px;border:1px solid var(--line);color:var(--mid);margin:0 4px 4px 0}
+h2.sec{font-family:Montserrat,Inter,sans-serif;font-size:clamp(24px,3.6vw,38px);font-weight:800;text-transform:uppercase;margin:24px 0 24px}
+.sw .rec{grid-column:1/-1}
+section.info{margin:24px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:0;border-top:1px solid var(--line)}
+.info div{padding:32px 28px 40px 0}
+.info h3{font-family:Montserrat,Inter,sans-serif;text-transform:uppercase;font-weight:800;font-size:15px;margin:0 0 10px}
+.info p,.info li{color:var(--mid);font-size:14.5px;margin:0}
+.info ul{margin:0;padding-left:18px}
+footer{background:#0b0b0b;color:#8c8c8c;margin-top:48px;padding:28px 20px;text-align:center;font:600 11px Montserrat,sans-serif;letter-spacing:.22em;text-transform:uppercase}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}.hero.flip .total{order:0}header .in{grid-template-columns:minmax(0,1fr)}header .art{display:none}.hero::before{display:none}}
+@media(max-width:600px){.pc{grid-template-columns:minmax(0,1fr)}}
+.calc{display:grid;gap:18px}.cg{background:#fff;border-radius:14px;box-shadow:0 1px 2px rgba(0,0,0,.06),0 8px 24px rgba(0,0,0,.06);padding:18px 20px}
+.cg>header{display:flex;align-items:center;gap:12px;border-bottom:1px solid #e5e5e5;padding-bottom:10px;margin-bottom:6px}
+.cg>header h3{margin:0;font:800 15px/1.2 Montserrat,Inter,sans-serif;text-transform:uppercase;letter-spacing:.02em;flex:1}
+.cg>header b{font-size:17px;white-space:nowrap}.cg label.row{display:flex;gap:10px;align-items:flex-start;padding:7px 0;border-bottom:1px solid #f0f0f0;cursor:pointer;font-size:14px}
+.cg label.row:last-child{border-bottom:0}.cg label.row span{flex:1}.cg label.row b{white-space:nowrap;font-weight:600}.cg label.row.off{color:#9a9a9a}.cg label.row.off b{text-decoration:line-through}
+.cg input{width:18px;height:18px;accent-color:#111;margin-top:1px;flex:none}.cg .gopt{display:flex;flex-wrap:wrap;gap:8px;padding:4px 0 10px 28px;font-size:13px;font-weight:600;color:#333}
+.cg .gopt label{display:flex;gap:6px;align-items:center;cursor:pointer}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:16px}
+@media(min-width:1000px){.tiles{grid-template-columns:repeat(4,minmax(0,1fr))}}
+a.tile{display:flex;flex-direction:column;background:#fff;color:var(--ink);text-decoration:none;border-radius:14px;overflow:hidden;box-shadow:0 1px 2px rgba(0,0,0,.06),0 10px 28px rgba(0,0,0,.08);transition:transform .15s,box-shadow .15s}
+a.tile:hover,a.tile:focus-visible{transform:translateY(-4px);box-shadow:0 2px 4px rgba(0,0,0,.08),0 18px 40px rgba(0,0,0,.14)}
+a.tile .ph{aspect-ratio:4/3;background:#fff;display:flex;align-items:center;justify-content:center;gap:6%;padding:6%;border-bottom:1px solid var(--line)}
+a.tile .ph img{width:100%;height:100%;object-fit:contain}
+a.tile .ph svg{width:38%;height:auto;color:#2a2a2a}
+a.tile .ph.ico{background:linear-gradient(160deg,#f6f6f6,#e6e6e6)}
+a.tile .tx{padding:12px 16px 14px;display:flex;align-items:end;justify-content:space-between;gap:10px}
+a.tile h3{margin:0;font:800 15px/1.2 Montserrat,Inter,sans-serif;text-transform:uppercase}
+a.tile .tx small{display:block;margin-top:4px;font:600 12.5px Inter,sans-serif;color:var(--mid)}
+a.tile .go{font:800 18px Montserrat,sans-serif;flex:none}
+a.tile.dark{background:#e8e8e8;color:#111}a.tile.dark .tx small{color:#555}
+a.tile.calc .go{color:#FF6600}a.tile.calc .ph{background:#e8e8e8;border-color:#d6d6d6}a.tile.calc .ph svg{color:#FF6600}
+body.home .tabbar{display:none}
+body:not(.home)>header{display:none}
+.tabbar{display:none!important}
+body{overflow-x:clip}
+.backbar{position:sticky;top:0;z-index:6;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);margin:-56px calc(50% - 50vw) 40px;padding:0 calc(50vw - 50%)}
+.backbar .in{display:flex;align-items:center;gap:16px;height:58px}
+a.back{display:inline-flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;font:800 13px Montserrat,Inter,sans-serif;text-transform:uppercase;letter-spacing:.06em;padding:8px 16px 8px 10px;border-radius:999px;transition:background .15s}
+a.back:hover,a.back:focus-visible{background:#ececec}
+a.back .ar{display:flex;align-items:center;justify-content:center;width:42px;height:42px;border-radius:50%;background:#0e0e0e;color:#fff;transition:transform .2s,background .2s}
+a.back .ar svg{display:block}
+a.back{padding:4px!important;gap:0!important}
+a.back:hover .ar{background:#FF6600}
+a.back:hover .ar{transform:translateX(-3px)}
+.backbar .ttl{font:800 15px Montserrat,Inter,sans-serif;text-transform:uppercase;color:var(--mid)}
+.backend{display:flex;justify-content:center;margin:48px 0 8px}
+@keyframes pageIn{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+main.anim>*{animation:pageIn .45s cubic-bezier(.2,.7,.2,1) both}
+main.anim>*:nth-child(2){animation-delay:.05s}main.anim>*:nth-child(3){animation-delay:.1s}main.anim>*:nth-child(4){animation-delay:.15s}main.anim>*:nth-child(n+5){animation-delay:.2s}
+main.anim .tiles>*{animation:pageIn .45s cubic-bezier(.2,.7,.2,1) both}
+main.anim .tiles>*:nth-child(2){animation-delay:.04s}main.anim .tiles>*:nth-child(3){animation-delay:.08s}main.anim .tiles>*:nth-child(4){animation-delay:.12s}main.anim .tiles>*:nth-child(5){animation-delay:.16s}main.anim .tiles>*:nth-child(6){animation-delay:.2s}main.anim .tiles>*:nth-child(7){animation-delay:.24s}
+::view-transition-old(root){animation:.22s ease both vtOut}::view-transition-new(root){animation:.32s ease both vtIn}
+@keyframes vtOut{to{opacity:0;transform:scale(.985)}}@keyframes vtIn{from{opacity:0}}
+@media(prefers-reduced-motion:reduce){main.anim>*,main.anim .tiles>*{animation:none}::view-transition-old(root),::view-transition-new(root){animation:none}}
+.item.ref .pic img{opacity:.9}
+.logos{display:flex;gap:10px;margin-bottom:6px}.logos img{width:48px;height:48px;object-fit:contain}
+:root{interpolate-size:allow-keywords}
+.cg details::details-content{block-size:0;overflow:clip;opacity:0;transition:block-size .45s ease,opacity .35s ease,content-visibility .45s allow-discrete}
+.cg details[open]::details-content{block-size:auto;opacity:1}
+@media (prefers-reduced-motion:reduce){.cg details::details-content{transition:none}}
+</style>
+</head>
+<body>
+<header><div class="dots"><i></i><i></i><i></i></div><div class="in"><div><img class="znak" src="img/znak.png" alt="Znak Hasiči Praha 1853"><h1>Technika pro digitalizaci<br>fotoarchivu<br>HZS Praha</h1><p class="lead">Digitalizace archivu negativů (kinofilm, 6x6, 6x9, skleněné desky a listové filmy) fotoaparátem Canon na reprostativu. Sestava pokryje formáty až do 18x24. Ceny jsou s DPH, ověřené 16. 12. 2026.</p></div><div class="art"><img src="img/hero-kit.png" alt="Negative Supply Pro Kit s fotoaparátem"></div></div></header>
+<div class="tabbar"><nav class="tabs" role="tablist" id="tabs"></nav></div>
+<div class="wrap">
+<main id="main"></main>
+</div>
+<footer>Ceny ověřené 16. 12. 2026</footer>
+<script>
+{
+const R=24.40,eur=v=>Math.round(v*R);
+const USD=22.589,usd=v=>Math.round(v*USD);
+const GBP=29.254;
+const ic={
+camera:'<svg viewBox="0 0 120 80" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"><path d="M10 26h22l8-12h30l8 12h32v44H10z"/><circle cx="60" cy="46" r="17"/><circle cx="60" cy="46" r="9"/><rect x="18" y="32" width="12" height="6" rx="1"/></svg>',
+lens:'<svg viewBox="0 0 120 80" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="18" y="20" width="76" height="40" rx="6"/><rect x="94" y="16" width="12" height="48" rx="3"/><path d="M34 20v40M48 20v40M64 20v40"/><rect x="8" y="26" width="10" height="28" rx="2"/></svg>',
+stand:'<svg viewBox="0 0 120 80" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"><rect x="12" y="66" width="96" height="8" rx="2"/><path d="M84 66V6"/><path d="M84 22H48"/><rect x="38" y="24" width="20" height="14" rx="2"/><path d="M48 38v8"/><path d="M78 30h12"/></svg>',
+panel:'<svg viewBox="0 0 120 80" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M10 54l20-34h80L90 54z"/><path d="M10 54v6h80v-6M90 60l20-34v-6"/><path d="M34 46l10-18M54 46l10-18M74 46l10-18" stroke-width="1.5" opacity=".5"/></svg>',
+carrier:'<svg viewBox="0 0 120 80" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="8" y="24" width="104" height="32" rx="4"/><rect x="34" y="30" width="22" height="20"/><rect x="62" y="30" width="22" height="20"/><circle cx="18" cy="40" r="4"/><circle cx="102" cy="40" r="4"/></svg>',
+hood:'<svg viewBox="0 0 120 80" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"><path d="M30 64h60l-10-44H40z"/><path d="M40 20h40"/><rect x="20" y="64" width="80" height="8" rx="2"/></svg>',
+release:'<svg viewBox="0 0 120 80" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><rect x="70" y="18" width="24" height="44" rx="8"/><circle cx="82" cy="32" r="5"/><path d="M70 50c-30 0-20 20-48 12"/><path d="M22 62h-8"/></svg>',
+glass:'<svg viewBox="0 0 120 80" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="16" y="12" width="88" height="56" rx="3"/><path d="M30 54l22-30M44 56l24-34" stroke-width="1.5" opacity=".5"/><path d="M16 22h-4M16 58h-4M104 22h4M104 58h4"/></svg>',
+blower:'<svg viewBox="0 0 120 80" fill="none" stroke="currentColor" stroke-width="2.5"><ellipse cx="48" cy="44" rx="26" ry="24"/><path d="M72 40h26M72 48h26M98 40v8"/><path d="M40 28c-6 4-8 10-8 16" opacity=".5"/></svg>',
+laptop:'<svg viewBox="0 0 120 80" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"><rect x="24" y="10" width="72" height="48" rx="3"/><path d="M8 66h104l-8-8H16z"/></svg>',
+monitor:'<svg viewBox="0 0 120 80" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"><rect x="12" y="6" width="96" height="56" rx="3"/><path d="M12 14h96" opacity=".4"/><path d="M60 62v10M44 74h32"/></svg>',
+probe:'<svg viewBox="0 0 120 80" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="60" cy="44" r="22"/><circle cx="60" cy="44" r="8"/><path d="M60 22V8h30" stroke-linecap="round"/></svg>',
+ssd:'<svg viewBox="0 0 120 80" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="30" y="10" width="60" height="60" rx="10"/><path d="M50 70v4h20v-4"/><circle cx="60" cy="24" r="2" fill="currentColor"/></svg>',
+nas:'<svg viewBox="0 0 120 80" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="34" y="6" width="52" height="68" rx="5"/><rect x="42" y="16" width="36" height="20" rx="2"/><rect x="42" y="42" width="36" height="20" rx="2"/><circle cx="74" cy="68" r="1.5" fill="currentColor"/></svg>',
+hdd:'<svg viewBox="0 0 120 80" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="26" y="8" width="68" height="64" rx="4"/><circle cx="60" cy="36" r="18"/><circle cx="60" cy="36" r="4"/><path d="M76 60l-12-18"/></svg>',
+lamp:'<svg viewBox="0 0 120 80" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"><rect x="10" y="12" width="34" height="24" rx="3" transform="rotate(-20 27 24)"/><rect x="76" y="12" width="34" height="24" rx="3" transform="rotate(20 93 24)"/><path d="M30 36l12 30M90 36l-12 30M20 70h80"/></svg>',
+book:'<svg viewBox="0 0 120 80" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"><path d="M60 22c-14-8-30-8-46-4v44c16-4 32-4 46 4 14-8 30-8 46-4V18c-16-4-32-4-46 4z"/><path d="M60 22v44"/><rect x="8" y="12" width="104" height="58" rx="2" opacity=".35"/></svg>',
+comp:'<svg viewBox="0 0 120 80" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"><rect x="20" y="40" width="60" height="26" rx="13"/><rect x="34" y="18" width="30" height="22" rx="3"/><circle cx="76" cy="24" r="8"/><path d="M80 52c20 0 20-20 30-20" stroke-linecap="round"/><path d="M28 66v6M72 66v6"/></svg>',
+glove:'<svg viewBox="0 0 120 80" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"><path d="M44 74V40l-8-14c-2-4 4-7 6-3l6 10V12c0-4 6-4 6 0v20V8c0-4 6-4 6 0v24V10c0-4 6-4 6 0v22V16c0-4 6-4 6 0v34c0 12-6 18-10 24z"/></svg>',
+card:'<svg viewBox="0 0 120 80" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="14" y="10" width="92" height="60" rx="3"/><g fill="currentColor"><rect x="22" y="18" width="14" height="12" opacity=".15"/><rect x="40" y="18" width="14" height="12" opacity=".3"/><rect x="58" y="18" width="14" height="12" opacity=".45"/><rect x="76" y="18" width="14" height="12" opacity=".6"/><rect x="22" y="34" width="14" height="12" opacity=".75"/><rect x="40" y="34" width="14" height="12" opacity=".9"/><rect x="58" y="34" width="14" height="12" opacity=".5"/><rect x="76" y="34" width="14" height="12" opacity=".25"/></g></svg>',
+level:'<svg viewBox="0 0 120 80" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="10" y="28" width="100" height="24" rx="4"/><rect x="44" y="33" width="32" height="14" rx="7"/><circle cx="60" cy="40" r="4"/><path d="M52 33v14M68 33v14"/></svg>',
+cable:'<svg viewBox="0 0 120 80" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><rect x="8" y="30" width="20" height="14" rx="3"/><rect x="92" y="36" width="20" height="14" rx="3"/><path d="M28 37c30 0 10 30 40 20s10-14 24-14"/></svg>',
+sleeve:'<svg viewBox="0 0 120 80" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="22" y="8" width="64" height="64" rx="2"/><path d="M22 24h64M22 40h64M22 56h64" opacity=".6"/><rect x="34" y="14" width="64" height="62" rx="2" opacity=".35"/></svg>',
+label:'<svg viewBox="0 0 120 80" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"><rect x="30" y="8" width="54" height="66" rx="8"/><rect x="38" y="16" width="38" height="14" rx="2"/><path d="M84 22h22v10H84" /><g fill="currentColor"><circle cx="45" cy="44" r="3"/><circle cx="57" cy="44" r="3"/><circle cx="69" cy="44" r="3"/><circle cx="45" cy="56" r="3"/><circle cx="57" cy="56" r="3"/><circle cx="69" cy="56" r="3"/></g></svg>',
+resp:'<svg viewBox="0 0 120 80" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"><path d="M24 30c12-14 60-14 72 0l-6 26c-8 12-46 12-54 0z"/><circle cx="60" cy="44" r="7"/><path d="M24 30L8 24M96 30l16-6M30 58L14 66M90 58l16 8"/></svg>',
+mask:'<svg viewBox="0 0 120 80" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="12" y="10" width="96" height="60" rx="3" fill="currentColor" fill-opacity=".85"/><rect x="34" y="22" width="52" height="36" fill="var(--soft)"/></svg>'
+};
+const camera={n:'Canon EOS R5 Mark II (tělo)',c:'Fotoaparát',i:'camera',img:'img/r5ii.jpg',gal:['img/r5ii.jpg','img/r5ii-2.jpg','img/r5ii-3.jpg','img/r5ii-4.jpg'],p:109990,why:'45 Mpx full frame. Tethering přes USB-C do počítače, elektronická závěrka bez otřesů.',s:[['Fotoškoda','https://www.fotoskoda.cz/canon-eos-r5-ii/'],['Fotolab (119 990 Kč)','https://www.fotolab.cz/produkt/canon-eos-r5-ii-body'],['Megapixel','https://www.megapixel.cz/canon-eos-r5-mark-ii-telo']]};
+const lens={n:'Canon RF 100 mm f/2,8 L Macro IS USM',c:'Objektiv',i:'lens',img:'img/rf100-1.jpg',gal:['img/rf100-1.jpg','img/rf100-2.jpg','img/rf100-3.jpg','img/rf100-4.jpg'],p:29992,why:'Makro se zvětšením až 1,4:1 a nejkratší zaostřovací vzdáleností 26 cm. Políčko kinofilmu vyplní celý snímač v měřítku 1:1.',s:[['Fotoškoda','https://www.fotoskoda.cz/canon-rf-100-mm-f-2-8-l-is-usm-macro/'],['Heureka (srovnání)','https://objektivy.heureka.cz/canon-rf-100mm-f-2_8-l-macro-is-usm/']]};
+const rs1={n:'Kaiser RS 1 s ramenem RA 1 (5510)',c:'Reprostativ',i:'stand',p:eur(564),eu:564,why:'Sloup 1 m, nosnost 4 kg, základna 45 x 50 cm. Pevně drží kameru rovnoběžně s negativem.',s:[['Foto Erhardt (DE)','https://www.foto-erhardt.com/tripods/other-manufacturers/kaiser-camera-stand-rs1-5510.html'],['Calumet (DE)','https://www.calumet.de/product/kaiser-reprostativ-rs-1-mit-kameraarm-ra-1']]};
+const rs10={n:'Kaiser RS 10 s ramenem RTP (5513)',c:'Reprostativ',i:'stand',img:'img/rs10-1.jpg',gal:['img/rs10-1.jpg','img/rs10-2.jpg','img/rs10-3.jpg'],p:eur(699.99),eu:699.99,why:'Reprostojan pro reprodukci filmových podložek velikosti 18 x 24 cm.',s:[['Foto Erhardt (DE)','https://www.foto-erhardt.com/accessories/other-photo-accessories/studio/kaiser-repro-stand-rs-10-5513-with-camera-arm-rtp-5524-1-m-s.html'],['Jaskamerakauppa (FI)','https://www.jaskamerakauppa.fi/en/shop/19968-kaiser-rs10-rtp-4001072055130.html']]};
+const p54={n:'Kaiser slimlite plano 2454, 32 x 22,8 cm',c:'Prosvětlovací panel',i:'panel',p:eur(112.90),eu:112.90,why:'LED panel 5000 K s CRI 95, rovnoměrné světlo. Svítící plocha pokryje negativ 13x18 s rezervou.',s:[['Foto Erhardt (DE)','https://www.foto-erhardt.com/accessories/other-photo-accessories/slide-accessories/kaiser-2454-led-light-panel-slimlite-plano-5000-k-32x22-8cm.html']]};
+const p55={n:'Kaiser slimlite plano 2455, 42,9 x 30,9 cm',c:'Prosvětlovací panel',i:'panel',img:'img/kaiser2455.jpg?v=4',gal:['img/kaiser2455.jpg?v=4','img/k2455-1.jpg','img/k2455-2.jpg','img/k2455-3.jpg'],p:eur(144.98),eu:144.98,why:'Prosvětlovací panel pro reprodukci, svítící plocha 42,9 x 30,9 cm.',s:[['Foto Erhardt (DE)','https://foto-erhardt.com/accessories/other-photo-accessories/slide-accessories/kaiser-2455-led-light-panel-slimlite-plano-5000-k-42-9x30-9cm.html'],['Srovnání cen','https://www.srovnanicen.cz/kaiser-led-prosvetlovaci-panel-31-x-42-8-cm-2455+d1238991365']]};
+const NSL={n:'Negative Supply 8x10 Light Source Pro MK2',c:'Prosvětlovací zdroj',i:'panel',img:'img/nsl-1.jpg',gal:['img/nsl-1.jpg','img/nsl-2.jpg','img/nsl-3.jpg'],p:Math.round(2124.16/1.2*GBP*1.21),gbP:'1 770,13',why:'Profesionální zdroj světla Negative Supply pro filmy do 8x10 palců (20,3 x 25,4 cm).',s:[['The Flash Centre (UK)','https://theflashcentre.com/products/negative-supply-8x10-light-source-pro-mk2']]};
+const KIT={n:'Negative Supply Pro Kit pro 35 mm, 120 a 4x5 (2024)',c:'Kompletní sada Negative Supply',i:'carrier',img:'img/nskit-1.jpg',gal:['img/nskit-1.jpg','img/nskit-2.jpg','img/nskit-3.jpg','img/nskit-4.jpg','img/nskit-5.jpg','img/nskit-6.jpg','img/nskit-7.jpg','img/nskit-8.jpg','img/nskit-9.jpg','img/nskit-10.jpg','img/nskit-11.jpg','img/nskit-12.jpg','img/nskit-13.jpg'],p:Math.round(2124.29*GBP*1.21),gbP:'2 124,29',why:'Sada pro reprodukci negativů do velikosti 4 x 5".',s:[['The Flash Centre (UK)','https://theflashcentre.com/products/negative-supply-pro-kit-for-35mm-120-4-x-5-film-scanning?variant=49659563933952']]};
+const common=[
+KIT,
+{n:'Canon BR-E2 bezdrátové dálkové ovládání',c:'Spoušť',i:'release',img:'img/bre2.jpg',p:2036,why:'Bezdrátová spoušť přes Bluetooth, kompatibilní s R5 Mark II.',s:[['Veashop (skladem)','https://veashop.cz/1827951-canon-br-e2-bezdratove-dalkove-ovladani.html']]},
+{choice:'glass',opts:[{n:'Negative Supply Pro Film Carrier 8x10',c:'Antinewtonové sklo na listový film',i:'glass',img:'img/nspro-1.jpg',gal:['img/nspro-1.jpg','img/nspro-2.jpg','img/nspro-3.jpg','img/nspro-4.jpg'],p:Math.round(2124.29*GBP*1.21),gbP:'2 124,29',why:'Profesionální držák s výklopným antinewtonovým sklem (ANR) pro skenování filmové podložky do velikosti 20,3 x 25,4 cm.',s:[['Firstcall Photographic (UK)','https://firstcall-photographic.co.uk/products/negative-supply-pro-film-carrier-8x10-for-large-format-film-scanning'],['The Flash Centre (UK)','https://theflashcentre.com/products/negative-supply-pro-film-carrier-8x10-for-up-to-8x10-inch-film-scanning']]},{n:'DT Framed Multi-Format Anti-Newton Glass Film Carrier 8x10',img:'img/dt-frame.jpg',c:'Antinewtonové sklo na listový film',i:'glass',p:Math.round(1004*USD*1.21),usdVat:1004,why:'Hliníkový rám s antinewtonovým sklem, vyrobený na digitalizaci filmové podložky do velikosti 20,3 x 25,4 cm.',s:[['Digital Transitions (US)','https://heritage-digitaltransitions.com/product/8-x-10-framed-multi-format-anti-newton-glass-film-carrier/']]}],labels:['Negative Supply Pro 8x10','DT rám 8x10']},
+];
+const V=[
+{id:'v18x24',t:'Reprodukce negativů do 18x24',ALL:(()=>{const f=t=>common.find(x=>t(x));const kit=f(x=>x===KIT),glass=f(x=>x.choice==='glass'),br=f(x=>x.n&&/BR-E2/.test(x.n));return [camera,lens,kit,rs10,glass,{choice:'light',labels:['NS 8x10 Light Source Pro MK2','Kaiser slimlite plano 2455'],opts:[NSL,p55]},br,...common.filter(x=>x!==kit&&x!==glass&&x!==br)]})(),get items(){return this.ALL.filter(x=>!x.when||SEL[x.when[0]]===x.when[1])}}
+];
+const SW=[
+{n:'Adobe Photography plán (Lightroom Classic + Photoshop + Camera Raw)',logo:['img/logo-ps.svg','img/logo-lrc.svg'],r:['úpravy','tethering','archivace'],p:eur(24.19),per:'měsíc',note:'24,19 € měsíčně při ročním závazku, tedy asi 7 080 Kč za rok, 1 TB cloudu',
+pro:['Camera Raw je přímo v něm, stejný engine v Lightroomu i Photoshopu','Lightroom Classic umí tethering s Canonem a katalog pro 15 000 snímků','Photoshop na retuš škrábanců, prachu a poškozených desek','Na Negative Lab Pro potřebujete právě Lightroom Classic'],
+con:['Jen předplatné, po zrušení nejde editovat','Tethering v Lightroomu je jednodušší a méně stabilní než v Capture One','Pro instituci (HZS) může být nutná dražší firemní licence'],
+s:[['Adobe – porovnání plánů','https://www.adobe.com/cz/creativecloud/photography/compare-plans.html']]},
+{n:'Claude Pro Plan',logo:['img/logo-claude.svg'],r:['automatická správa archivu'],p:eur(22),per:'měsíc',note:'Předplatné 22 € měsíčně, tedy asi 6 444 Kč za rok.',
+pro:['Navrhne popisy fotek, klíčová slova a evidenční údaje do tabulky','Přes konektor Adobe dělá hromadné úpravy a exporty zadané slovem','Přepíše a zpracuje evidenční knihy z fotek do tabulky','Pomáhá s postupy, nastavením programů a skripty na přejmenování souborů'],
+con:['Nenahradí Camera Raw ani Lightroom, převod negativů a archivní TIFFy dělá Adobe','Výstupy je potřeba kontrolovat, hlavně data a jména','Má limity použití, při velkých dávkách se musí čekat'],
+s:[['claude.com – ceny','https://claude.com/pricing']]},
+
+];
+const AI=[
+{n:'Oficiální konektor Adobe pro Claude',r:['oficiální','Photoshop','Lightroom'],d:'Adobe ho vydal pro Clauda. Napíšete, co chcete s fotkou udělat, a Claude to provede přes nástroje Adobe přímo v konverzaci.',
+can:['Úprava barev, světla a tónů','Použití presetů z Lightroomu','Ořez a změna velikosti, i stejně na celou sérii','Odstranění pozadí, import souborů z Photoshopu','Hledání v souborech Creative Cloud'],
+lim:['Neovládá Lightroom Classic ani katalog ve vašem počítači','Podpora RAW a velikost dávek nejsou uvedené','Optimalizované pro angličtinu','Nepodporuje firemní (enterprise) a školní účty Adobe'],
+need:'Claude (i zdarma), účet Adobe volitelně. Instalace v Claudovi: Přizpůsobit → Pluginy → Adobe, pak připojit na kartě Konektory.',
+s:[['Adobe – návod','https://helpx.adobe.com/creative-cloud/apps/integration-with-other-apps/adobe-connectors/adobe-for-claude.html']]},
+{n:'Komunitní pluginy pro Lightroom Classic (MCP)',r:['neoficiální','Lightroom Classic'],d:'Malé open-source projekty, které propojí Clauda s Lightroom Classic ve vašem počítači. Popíšete vzhled a Claude nastaví hodnoty ve vývojce.',
+can:['Nastavení expozice, kontrastu, černobílé a dalších posuvníků','Použití vašich presetů podle názvu','Import a export složek a kolekcí','Některé umí hodnocení a klíčová slova'],
+lim:['Zkušební stav: jeden je jen pro Mac, druhý zatím vrací testovací data','Instalace přes Node.js a ruční přidání pluginu do Lightroomu','Bez podpory, vhodné spíš na zkoušku na kopii katalogu'],
+need:'Lightroom Classic, Claude Desktop, Node.js a trochu technické zručnosti.',
+s:[['Lightroom Classic MCP (Glama)','https://glama.ai/mcp/servers/yopiesuryadi/lightroom-classic-mcp-server'],['Lightroom MCP (LobeHub)','https://lobehub.com/mcp/automaat-lightroom-mcp']]}
+];
+const PC={id:'pc',t:'Výpočetní technika',items:[
+{n:'ASUS ProArt P16 (H7606WP-OLED013X)',img:'img/p16-1.jpg',gal:['img/p16-1.jpg','img/p16-2.jpg','img/p16-3.jpg'],c:'Notebook · Windows',i:'laptop',p:70201,od:1,why:'Ryzen AI 9 HX 370, 32 GB RAM, 2 TB SSD, RTX 5070. 16" 4K OLED displej pro grafiky s pokrytím DCI-P3.',s:[['TS Bohemia','https://www.tsbohemia.cz/asus-proart-p16-h7606wp-oled013x-nano-black-celokovovy_d554483'],['Alza','https://www.alza.cz/asus-proart-p16-h7606wp-oled013x-nano-black-celokovovy-d12951640.htm'],['Heureka','https://notebooky.heureka.cz/asus-proart-p16-h7606wp-oled013x/']]},
+{n:'BenQ PhotoVue SW272U, 27" 4K',img:'img/sw272-1.jpg',gal:['img/sw272-1.jpg','img/sw272-2.jpg','img/sw272-3.jpg'],c:'Monitor',i:'monitor',p:26851,why:'Fotografický monitor s 99 % Adobe RGB, hardwarovou kalibrací a stínítkem.',s:[['Fotoškoda','https://www.fotoskoda.cz/benq-photovue-sw272u/'],['Alza','https://www.alza.cz/27-benq-photovue-sw272u-d7855235.htm'],['Heureka','https://monitory.heureka.cz/benq-sw272u/']]},
+{n:'Calibrite Display Plus HL',img:'img/calibrite.jpg',c:'Kalibrační sonda',i:'probe',p:6851,why:'Kalibrace barev monitoru.',s:[['Fotoškoda','https://www.fotoskoda.cz/calibrite-colorchecker-display-plus-hl/'],['Megapixel','https://www.megapixel.cz/calibrite-display-plus-hl']]},
+{n:'Samsung T9 Portable SSD 4 TB',img:'img/t9-1.jpg?v=4',gal:['img/t9-1.jpg?v=4','img/t9-2.jpg?v=4'],c:'Kopie 1 · pracovní disk',i:'ssd',p:8890,od:1,why:'Přenosný disk.',s:[['Alza','https://www.alza.cz/samsung-portable-ssd-t9-4tb-cerny-d7964529.htm'],['TS Bohemia','https://www.tsbohemia.cz/samsung-ssd-t9-4tb-cerny_d503211'],['Heureka','https://pevne-disky-externi.heureka.cz/samsung-portable-t9-4tb-mu-pg4t0b-eu/']]},
+{n:'Synology DiskStation DS225+',img:'img/ds225.jpg',c:'Kopie 2 · NAS',i:'nas',p:9259,od:1,why:'Síťové úložiště pro dva disky v zrcadle (RAID 1).',s:[['TS Bohemia','https://www.tsbohemia.cz/synology-ds225-diskstation_d558396'],['Smarty','https://www.smarty.cz/Synology-DiskStation-DS225-NAS-server-4p235284'],['Heureka','https://diskova-pole.heureka.cz/synology-diskstation-ds225-plus_2/']]},
+{n:'2× WD Red Plus 8 TB',img:'img/wdred.jpg?v=2',c:'Disky do NAS',i:'hdd',p:2*9490,od:1,why:'NAS disky pro nepřetržitý provoz.',s:[['TS Bohemia','https://www.tsbohemia.cz/wd-red-plus-8tb_d514105'],['Smarty','https://www.smarty.cz/WD-Red-Plus-WD80EFPX-HDD-3-5-8TB-4p250629'],['Heureka','https://pevne-disky.heureka.cz/wd-red-plus-8tb-wd80efpx/']]},
+{n:'WD Elements Desktop 8 TB',img:'img/wdel.jpg?v=2',c:'Kopie 3 · mimo archiv',i:'hdd',p:8198,od:1,why:'Třetí kopie uložená jinde, třeba na jiné stanici HZS. Jednou za měsíc se aktualizuje z NAS.',s:[['Alza','https://www.alza.cz/wd-elements-desktop-8tb-d5455729.htm'],['Smarty','https://www.smarty.cz/WD-Elements-Desktop-8TB-Externi-3-5-disk-USB-3-0-4p130003'],['Heureka','https://pevne-disky-externi.heureka.cz/wd-elements-desktop-8tb-wdbwlg0080hbk-eesn/']]}
+]};
+const REF=(it,why)=>Object.assign({},it,{p:0,off:1,ref:1,full:it.p},why?{why}:{});
+const KN={id:'knihy',t:'Reprodukce dokumentů',items:[REF(camera),
+{n:'Canon RF 35 mm f/1,8 Macro IS STM',img:'img/rf35-1.jpg',gal:['img/rf35-1.jpg','img/rf35-2.jpg','img/rf35-3.jpg'],c:'Objektiv',i:'lens',p:14990,why:'Kratší ohnisko, aby se na sloup vysoký 1 m vešla celá dvojstrana velké knihy. Ostrý, se zvětšením až 1:2, takže zvládne i detail.',s:[['Alza','https://www.alza.cz/canon-rf-35mm-f-1-8-makro-is-stm-d5456050.htm'],['Heureka (od 11 546 Kč)','https://objektivy.heureka.cz/canon-rf-35mm-f-1_8-macro-is-stm/'],['Megapixel','https://www.megapixel.cz/objektivy/canon-rf/makro']]},REF(rs10,'Stejný reprostativ jako u reprodukce negativů, sloup 1 m.'),
+{n:'Kaiser RB 24D, sada 2 LED světel',img:'img/rb24-1.jpg',gal:['img/rb24-1.jpg','img/rb24-2.jpg','img/rb24-3.jpg','img/rb24-4.jpg'],c:'Osvětlení',i:'lamp',p:Math.round(usd(999)*1.21),usdP:999,why:'Dvě denní LED světla s CRI 95 na ramenech u reprostativu, svítí z obou stran pod úhlem 45°. Stránky jsou nasvícené rovnoměrně a lesk se neodráží do objektivu.',s:[['Adorama (US)','https://www.adorama.com/kr205468.html'],['Galaxus (EU, teď nedostupné)','https://www.galaxus.it/en/s1/product/kaiser-led-beleuchtungseinricht-ung-rb-24d-surface-luminaire-constant-light-57622826']]},
+{n:'Kaiser držák na knihy 44/41 (5771)',img:'img/kb-1.jpg',gal:['img/kb-1.jpg','img/kb-2.jpg','img/kb-3.jpg','img/kb-4.jpg'],c:'Držák a přítlačné sklo',i:'book',p:eur(499),eu:499,why:'Kolébka s pěnovými klíny vyrovná otevřenou knihu a 6mm barevně neutrální sklo jemně přitiskne stránky. Pro knihy do 44 x 41 cm a výšky 14,5 cm.',s:[['Calumet (DE)','https://www.calumet.de/product/kaiser-buchhalterung-44-41'],['Galaxus (DE)','https://www.galaxus.de/de/s1/product/kaiser-fototechnik-kaiser-buchhalterung-4441-weiteres-zubehoer-studioausruestung-zubehoer-13932841']]}
+]};
+const PR={id:'prislusenstvi',t:'Ostatní příslušenství',items:[
+{n:'Fengda AS-186, airbrush kompresor s pistolkou a hadicí 3 m',img:'img/kompresor.jpg',c:'Ofukování',i:'comp',p:2219+600,why:'Tichý bezolejový kompresor (56 dB) se 3l vzdušníkem, regulátorem tlaku, manometrem a filtrem vody.',s:[['Airbrush-shop.cz','https://www.airbrush-shop.cz/iwata/eshop/3-1-Airbrush-kompresory/0/5/1430-kompresor-Fengda-AS-186'],['Heureka','https://kompresory.heureka.cz/fengda-as-186/'],['Heureka – hadice','https://kompresory.heureka.cz/airbrush-hadice-s-rychlospojkou-3-m/']]},
+{n:'Brother PT-E310BTVP, štítkovač',img:'img/brother-e310.jpg',c:'Popisky',i:'label',p:3528,od:1,why:'Odolné štítky s evidenčním číslem na obaly a krabice.',s:[['Alza','https://www.alza.cz/brother-pt-e310btvp-d12604780.htm'],['Heureka','https://tiskarny-stitku.heureka.cz/brother-pt-e310btvp-pte310btvpql1/']]},
+{n:'Drobné příslušenství a čištění',img:'img/pr-brush.jpg',gal:['img/pr-brush.jpg','img/pr-glove.jpg','img/pr-cc.jpg','img/pr-rocket.jpg','img/kaiser-blower.jpg'],c:'Sada',i:'blower',p:8000,est:1,why:"Balónek Kaiser se štětečkem, Giottos Rocket, antistatický štětec Kinetronics StaticWisk, nitrilové rukavice (100 ks), Calibrite ColorChecker Classic, vodováha do sáněk blesku, kabel Tether Tools TetherPro USB-C 4,6 m a respirátory 3M FFP3 (10 ks).",s:[["Balónek Kaiser", "https://www.fotoskoda.cz/kaiser-ofukovaci-balonek-se-steteckem-6316/"], ["Giottos Rocket", "https://cisteni-fotoaparaty.heureka.cz/giottos-aa1900-super-rocket/"], ["StaticWisk", "https://www.fotoskoda.cz/kinetronics-sw-060-stetecek-antistaticky-60-mm-sirka/"], ["Rukavice", "https://www.alza.cz/maxi/wimex-nitrilove-rukavice-nepudrovane-cerne-xl-100-ks-d12499652.htm"], ["ColorChecker", "https://www.fotoskoda.cz/x-rite-colorchecker-classic/"], ["Vodováha", "https://www.fotoskoda.cz/"], ["TetherPro kabel", "https://usb-kabely.heureka.cz/tether-tools-cuc15rt-org-usb-c-na-usb-c-zahnuty-konektor-4_6m-oranzovy/"], ["Respirátory", "https://respiratory.heureka.cz/3m-aura-9332-plus-skladaci-respirator-ffp3-nr-d-s-ventilkem_3/"]]}
+]};
+const AR={id:'archivace',t:'Archivace filmů a desek',items:[
+{n:'ADOX Adofile obaly na svitkový film 6x6–6x9, 200 listů',img:'img/adox.jpg',c:'Svitky · ~1000 snímků',i:'sleeve',p:200*17,why:'Průhledné obaly z neutrálního polypropylenu do pořadače, prodej po listech (asi 17 Kč za list). 200 listů stačí na 1000 snímků i při rozměrech 6 x 9 cm.',s:[['Fotoškoda','https://www.fotoskoda.cz/adox-adofile-archiv-6x6-6x7-6x9-pp/'],['Hama 6x6 (Fotoškoda)','https://www.fotoskoda.cz/hama-archiv-6x612-pp-2038/']]},
+{n:'Archivní pořadač na 200 listů s krabicí, 1 ks',img:'img/porad-1.jpg',gal:['img/porad-1.jpg','img/porad-2.jpg','img/porad-3.jpg'],c:'Svitky · pořadač',i:'sleeve',p:eur(24.98),eu:24.98,why:'Pořadač s ochrannou krabicí proti prachu a světlu.',s:[['Fotoimpex (DE)','https://www.fotoimpex.com/archival/fotoimpex-archival-binder-for-200-sheets-with-dust-protection-box-grey.html']]},
+{n:'Průsvitné obálky z archivního papíru 13x18, 10× 100 ks',img:'img/obalky1318.jpg',c:'Listový film · ~1000 ks',i:'sleeve',p:10*384,why:'Obálky KLUG z archivního papíru 40 g/m² bez alkalické rezervy, papír i lepidlo s testem PAT. Film v nich dýchá, takže se hodí i pro rozkládající se acetát. Balení 100 ks za 384 Kč; 9x12 za 242 Kč, 18x24 za 656 Kč.',s:[['Ceiba (KL1215)','https://eshop.ceiba.cz/transparentni_obalky']]},
+{n:'Archivní krabice KLUG KL2115015 na negativy 13x18, 4 ks',c:'Listový film · krabice',i:'book',img:'img/krabice1318.jpg',p:4*690,why:'Krabice KLUG na negativy 13x18 s výsuvnou vnitřní schránkou. Cena 690 Kč za kus.',s:[['Ceiba','https://eshop.ceiba.cz/']]},
+{n:'Čtyřchlopňové obálky na skleněné desky, 1000 ks',img:'img/ctyrchlopne.jpg',c:'Skleněné desky · obálky',i:'sleeve',p:4*1694+4*2355+2*3458,why:'Obálky KLUG z archivního papíru 120 g/m² bez alkalické rezervy, s testem PAT (ISO 18916). Deska se vkládá bez posouvání po emulzi. Počítáno 400 ks 9x12 (1 694 Kč/100), 400 ks 13x18 (2 355 Kč/100) a 200 ks 18x24 (3 458 Kč/100).',s:[['Ceiba (KL5111, KL5115, KL5116)','https://eshop.ceiba.cz/nepruhledne_obaly_klopove']]},
+{n:'Krabice KS 17 Heavy-Duty na skleněné desky, 11 ks',img:'img/ks17.jpg',c:'Skleněné desky · krabice',i:'book',p:11*801,why:'Zesílená víková krabice KLUG určená i na skleněné desky. Počet kusů je odhad pro 800 desek 9x12 a 13x18.',s:[['Ceiba','https://eshop.ceiba.cz/krabice_v_typ_ks_17_heavy_duty']]},
+]};
+const sec=(k='Seznam',h='Položky a ceny',n='02.')=>`<div class="sechead"><span class="k">${n} ${esc(k)}</span><h2>${esc(h)}</h2><hr></div>`;
+let SEL={glass:0,kit:0,light:0};try{const x=JSON.parse(localStorage.getItem('sel')||'{}');if(x.glass>=0&&x.glass<2)SEL.glass=x.glass;if(x.kit===1)SEL.kit=1;if(x.light===1)SEL.light=1}catch(e){}
+const R_=it=>it.opts?Object.assign({},it.opts[SEL[it.choice]],{choice:it.choice,labels:it.labels}):it;
+const tot=v=>v.items.reduce((a,b)=>a+R_(b).p,0);
+const kc=n=>n.toLocaleString('cs-CZ')+' Kč';
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const max=Math.max(...V.map(tot));
+const tabs=document.getElementById('tabs'),main=document.getElementById('main');
+const TABS=[['uvod','← Menu'],[V[0].id,'Reprodukce negativů'],['knihy','Reprodukce dokumentů'],['pc','Výpočetní technika'],['archivace','Archivace'],['software','Software'],['prislusenstvi','Příslušenství'],['kalkulace','Kalkulace']];
+tabs.innerHTML=TABS.map(([id,t])=>`<button role="tab" id="t-${id}" data-id="${id}">${esc(t)}</button>`).join('');
+const card=it0=>{const it=R_(it0);return `<article class="item${it.ref?' ref':''}">${it.img?`<div class="pic photo"><img src="${esc(it.img)}" alt="${esc(it.n)}" loading="lazy"></div>${it.gal?`<div class="gal">${it.gal.map((g,i)=>`<button type="button" data-src="${esc(g)}" aria-label="Pohled ${i+1}"${i?'':' aria-pressed="true"'}><img src="${esc(g)}" alt=""></button>`).join('')}</div>`:it.galpad?`<div class="gal" aria-hidden="true" style="visibility:hidden"><button type="button" tabindex="-1"><img src="${esc(it.img)}" alt=""></button></div>`:''}`:`<div class="pic" aria-hidden="true">${ic[it.i]}</div>`}<div class="body">${it.choice?`<div class="opt" role="radiogroup" aria-label="Vyberte variantu">${it.labels.map((l,n)=>`<label><input type="radio" name="${it.choice}" value="${n}"${SEL[it.choice]===n?' checked':''}> ${esc(l)}</label>`).join('')}<span class="note" style="margin:0">Do součtu se počítá jen vybraná varianta.</span></div>`:''}<div class="tag">${esc(it.c)}</div><h2>${esc(it.n)}</h2><p class="why">${esc(it.why)}</p>
+ <div class="foot"><div class="price">${it.ref?`<span class="est" style="margin:0">Započteno v Reprodukci negativů</span>`:it.off?`<s style="color:#9a9a9a">${kc(it.full)}</s><span class="est">nezapočteno</span>`:`${it.od?'od ':''}${kc(it.p)}`}${it.est?'<span class="est">odhad</span>':''}${it.ref?'':`<small>${it.eu?it.eu.toLocaleString('cs-CZ',{minimumFractionDigits:2})+' € s DPH':it.usdP?it.usdP+' USD bez DPH + 21 % české DPH, bez cla a dopravy':it.gbP?it.gbP+' £ bez britské DPH + 21 % české DPH, bez cla a dopravy':it.usdVat?(it.usdVat+' USD + 21 % DPH při dovozu, bez cla a dopravy'+(it.ask?'; kit na dotaz navíc':'')):'s DPH'}</small>`}</div></div>
+ <div class="shops">${it.s.map(([n,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a>`).join('')}</div></div></article>`};
+const BARS=v=>{const it=v.items.map(R_).filter(x=>x.p>0).sort((x,y)=>y.p-x.p),top=it.slice(0,5),rest=it.slice(5).reduce((a,b)=>a+b.p,0),T=it.reduce((a,b)=>a+b.p,0),rows=[...top.map(x=>[x.n.replace(/ \(.*\)/,''),x.p]),...(rest?[['Ostatní',rest]]:[])];return rows.map(([n,p],i)=>`<div class="bar${i<2?' on':''}"><span>${esc(n)}</span><i style="width:${(p/T*100).toFixed(1)}%"></i><b>${kc(p)}</b></div>`).join('')};
+function showKN(){
+ for(const b of tabs.children)b.setAttribute('aria-selected',b.dataset.id==='knihy');
+ const v=KN;
+ main.innerHTML=`${sec('Seznam','Položky a ceny','01.')}<div class="grid">${v.items.map(card).join('')}</div>
+ ${sec('Souhrn','Náklady','02.')}<div class="hero"><div class="total"><div class="k">Reprodukce dokumentů · celková cena</div><div class="v">${kc(tot(v))}</div></div>
+ <div class="sum"><h3>Náklady</h3>${BARS(v)}</div></div>`;
+}
+function showPR(){
+ for(const b of tabs.children)b.setAttribute('aria-selected',b.dataset.id==='prislusenstvi');
+ const v=PR;
+ main.innerHTML=`${sec('Seznam','Položky a ceny','01.')}<div class="grid">${v.items.map(card).join('')}</div>
+ ${sec('Souhrn','Náklady','02.')}<div class="hero"><div class="total"><div class="k">Ostatní příslušenství · celková cena</div><div class="v">${kc(tot(v))}</div><div class="s">${v.items.length} položky, s DPH. „Od“ je nejnižší cena z Heureky, „odhad“ není ověřená cena.</div></div>
+ <div class="sum"><h3>Náklady</h3>${BARS(v)}</div></div>`;
+}
+function showAR(){
+ for(const b of tabs.children)b.setAttribute('aria-selected',b.dataset.id==='archivace');
+ const v=AR;
+ main.innerHTML=`${sec('Seznam','Položky a ceny','01.')}<div class="grid">${v.items.map(card).join('')}</div>
+ ${sec('Souhrn','Náklady','02.')}<div class="hero"><div class="total"><div class="k">Archivace · předběžně na 3× 1000 kusů</div><div class="v">${kc(tot(v))}</div><div class="s">1000 snímků svitkového filmu, 1000 listových filmů a 1000 skleněných desek. Ceny s DPH, z českých e-shopů.</div></div>
+ <div class="sum"><h3>Náklady</h3>${BARS(v)}</div></div>`;
+}
+function showPC(){
+ for(const b of tabs.children)b.setAttribute('aria-selected',b.dataset.id==='pc');
+ const v=PC;
+ main.innerHTML=`${sec('Seznam','Položky a ceny','01.')}<div class="grid">${v.items.map(card).join('')}</div>
+ ${sec('Souhrn','Náklady','02.')}<div class="hero"><div class="total"><div class="k">Výpočetní technika · celková cena</div><div class="v">${kc(tot(v))}</div><div class="s">${v.items.length} položek, s DPH. U položek „od“ je nejnižší cena z Heureky.</div></div>
+ <div class="sum"><h3>Náklady</h3>${BARS(v)}</div></div>`;
+}
+function showSW(){
+ for(const b of tabs.children)b.setAttribute('aria-selected',b.dataset.id==='software');
+ const y=eur(24.19)*12+eur(22)*12;
+ main.innerHTML=` ${sec('Programy','Software','01.')}<div class="sw">${SW.map(it=>`<article class="item"><div class="body">${it.logo?`<div class="logos">${it.logo.map(l=>`<img src="${l}" alt="">`).join('')}</div>`:''}<div>${it.r.map(r=>`<span class="role">${esc(r)}</span>`).join('')}</div><h2>${esc(it.n)}</h2>
+ <div class="price">${it.p?kc(it.p):'Zdarma'}${it.p?`<span class="est">${esc(it.per)}</span>`:''}<small>${esc(it.note)}</small></div>
+ <div class="shops" style="margin-top:auto;padding-top:12px">${it.s.map(([n,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a>`).join('')}</div></div></article>`).join('')}</div>
+ ${sec('Souhrn','Náklady','02.')}<div class="hero"><div class="total"><div class="k">Doporučená kombinace · první rok</div><div class="v">${kc(y)}</div><div class="s">Adobe Photography plán a Claude Pro Plan na rok.</div></div>
+ <div class="sum"><h3>Náklady</h3>${BARS(SWY)}</div></div>`;
+}
+
+const SWY={id:'software',t:'Software · první rok',items:[{n:'Adobe Photography plán, 12 měsíců',p:eur(24.19)*12},{n:'Claude Pro Plan, 12 měsíců',p:eur(22)*12}]};
+const GR=()=>[{id:'v18x24',t:'Reprodukce negativů do 18x24',items:V[0].items},KN,PC,AR,SWY,PR];
+let OPEN={};let OFF={};try{OFF=JSON.parse(localStorage.getItem('off')||'{}')||{}}catch(e){}
+const ln=(g,i)=>R_(g.items[i]);
+const KY=(g,it)=>g.id+':'+(it.n||it.choice);
+const gsum=g=>g.items.reduce((a,b)=>a+(OFF[KY(g,b)]?0:R_(b).p),0);
+const allFor=(gl,lt)=>{const k=SEL.glass,q=SEL.light;SEL.glass=gl;SEL.light=lt;const t=GR().reduce((a,g)=>a+g.items.reduce((x,y)=>x+R_(y).p,0),0);SEL.glass=k;SEL.light=q;return t};
+const COMBOS=()=>{const o=[];for(const gl of [0,1])for(const kt of [0,1])o.push({t:allFor(gl,kt),gl,kt});return o};
+function showCalc(){
+ for(const b of tabs.children)b.setAttribute('aria-selected',b.dataset.id==='kalkulace');
+ const G=GR(),T=G.reduce((a,g)=>a+gsum(g),0),CB=COMBOS(),tots=CB.map(x=>x.t),hi=Math.max(...tots),lo=Math.min(...tots),hiC=CB[tots.indexOf(hi)],loC=CB[tots.indexOf(lo)],gl=V[0].ALL.find(x=>x.choice==='glass'),lab=c=>gl.labels[c.gl]+(c.kt?' + Kaiser':' + NS Light Source');
+ main.innerHTML=`<div class="hero"><div class="total"><div class="k">Kalkulace · vybraná konfigurace</div><div class="v" id="calcT">${kc(T)}</div><div class="s">Součet zaškrtnutých položek ze všech záložek, s DPH, bez dopravy a cla.</div></div>
+ <div class="sum"><h3>Celkem za vše</h3>
+ <div class="bar on"><span>Nejdražší varianta (${esc(lab(hiC))})</span><i style="width:100%"></i><b>${kc(hi)}</b></div>
+ <div class="bar"><span>Nejlevnější varianta (${esc(lab(loC))})</span><i style="width:${(lo/hi*100).toFixed(1)}%"></i><b>${kc(lo)}</b></div>
+ ${G.map(g=>{const p=gsum(g);return `<div class="bar"><span>${esc(g.t)}</span><i style="width:${(p/hi*100).toFixed(1)}%"></i><b>${kc(p)}</b></div>`}).join('')}
+ <p class="note">Software je počítán jen na první rok, další roky stejně, asi ${kc(eur(24.19)*12+eur(22)*12)} ročně.</p></div></div>
+ ${sec('Kalkulátor','Vyberte, co chcete koupit')}
+ <div class="calc">${G.map(g=>{const all=g.items.every(b=>b.ref||!OFF[KY(g,b)]);const n=g.items.filter(b=>!b.ref&&!OFF[KY(g,b)]).length;return `<section class="cg"><details data-o="${g.id}"${OPEN[g.id]?' open':''}><summary><input type="checkbox" data-g="${g.id}"${all?' checked':''} aria-label="Celá skupina ${esc(g.t)}"><h3>${esc(g.t)}</h3><span class="cnt">${n} z ${g.items.filter(x=>!x.ref).length}</span><b>${kc(gsum(g))}</b></summary>
+ ${g.items.filter(x=>!x.ref).map((it0,i)=>{const it=R_(it0),k=KY(g,it0),on=!OFF[k];return `<label class="row${on?'':' off'}"><input type="checkbox" data-k="${k}"${on?' checked':''}><span>${esc(it.n)}</span><b>${it.od?'od ':''}${kc(it.p)}</b></label>${it.choice?`<div class="gopt" role="radiogroup" aria-label="Varianta skla">${it.labels.map((l,n)=>`<label><input type="radio" name="${it.choice}" value="${n}"${SEL[it.choice]===n?' checked':''}> ${esc(l)}${it0.opts[n].p?` (${kc(it0.opts[n].p)})`:''}</label>`).join('')}</div>`:''}`}).join('')}</details></section>`}).join('')}</div>`;
+}
+
+function showHome(){
+ for(const b of tabs.children)b.setAttribute('aria-selected',b.dataset.id==='uvod');
+ document.body.classList.add('home');
+ const sw=eur(24.19)*12+eur(22)*12,T=COMBOS().map(x=>x.t),hi=Math.max(...T),lo=Math.min(...T);
+ const calcI='<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"><rect x="14" y="6" width="36" height="52" rx="5"/><rect x="20" y="12" width="24" height="10" rx="1.5"/><path d="M22 32h4M30 32h4M38 32h4M22 40h4M30 40h4M38 40h4M22 48h4M30 48h4M38 48h4"/></svg>';
+ const t=[
+ ['v18x24','Reprodukce negativů',kc(tot(V[0])),'<img src="img/tile-skenovani.jpg" alt="">',''],
+ ['knihy','Reprodukce dokumentů',kc(tot(KN)),'<img src="img/tile-dokumentace.jpg" alt="">',''],
+ ['pc','Výpočetní technika',kc(tot(PC)),'<img src="img/tile-pc.jpg?v=3" alt="">',''],
+ ['archivace','Archivace filmů a desek',`předběžně ${kc(tot(AR))}`,'<img src="img/tile-archivace.jpg?v=4" alt="">',''],
+ ['software','Software',`první rok ${kc(sw)}`,'<img src="img/logo-ps.svg" alt="" style="width:24%;height:auto"><img src="img/logo-lrc.svg" alt="" style="width:24%;height:auto"><img src="img/logo-claude.svg" alt="" style="width:24%;height:auto">',''],
+ ['prislusenstvi','Ostatní příslušenství',kc(tot(PR)),'<img src="img/tile-prislusenstvi.jpg?v=2" alt="">',''],
+ ['kalkulace','Kalkulace',`celkem ${kc(lo)} až ${kc(hi)}`,calcI,'ico'],];
+ main.innerHTML=`<div class="tiles">${t.map(([id,h,p,ph,c])=>`<a class="tile${id==='kalkulace'?' dark calc':''}" href="#${id}"><div class="ph ${c}">${ph}</div><div class="tx"><div><h3>${esc(h)}</h3><small>${p}</small></div><span class="go">→</span></div></a>`).join('')}</div>`;
+ scrollTo(0,0);
+}
+function show_(id){
+ if(!id||id==='uvod')return showHome();
+ document.body.classList.remove('home');
+ if(id==='kalkulace')return showCalc();
+ if(id==='software')return showSW();
+ if(id==='pc')return showPC();
+ if(id==='knihy')return showKN();
+ if(id==='prislusenstvi')return showPR();
+ if(id==='archivace')return showAR();
+ const v=V.find(x=>x.id===id)||V[0];
+ for(const b of tabs.children)b.setAttribute('aria-selected',b.dataset.id===v.id);
+ main.innerHTML=`${sec('Seznam','Položky a ceny','01.')}<div class="grid">${v.items.map(card).join('')}</div>
+ ${sec('Souhrn','Náklady','02.')}<div class="hero"><div class="total"><div class="k">${esc(v.t)} · celková cena setu</div><div class="v">${kc(tot(v))}</div><div class="s">${v.items.length} položek, s DPH, bez dopravy</div></div>
+ <div class="sum"><h3>Náklady</h3>${(()=>{const it=v.items.map(R_).sort((x,y)=>y.p-x.p),top=it.slice(0,5),rest=it.slice(5).reduce((a,b)=>a+b.p,0),T=tot(v),rows=[...top.map(x=>[x.n.replace(/ \(.*\)/,''),x.p]),['Ostatní',rest]];return rows.map(([n,p],i)=>`<div class="bar${i<2?' on':''}"><span>${esc(n)}</span><i style="width:${(p/T*100).toFixed(1)}%"></i><b>${kc(p)}</b></div>`).join('')})()}</div></div>`;
+}
+tabs.addEventListener('click',e=>{const b=e.target.closest('button');if(b){location.hash=b.dataset.id}});
+tabs.addEventListener('keydown',e=>{if(e.key!=='ArrowRight'&&e.key!=='ArrowLeft')return;const ids=TABS.map(x=>x[0]);const i=Math.max(ids.indexOf(location.hash.slice(1)),0);const n=ids[(i+(e.key==='ArrowRight'?1:ids.length-1))%ids.length];location.hash=n;document.getElementById('t-'+n).focus()});
+main.addEventListener('change',e=>{const r=e.target;if(r.type==='checkbox'){if(r.dataset.k){if(r.checked)delete OFF[r.dataset.k];else OFF[r.dataset.k]=1}else if(r.dataset.g){const g=GR().find(x=>x.id===r.dataset.g);g.items.forEach(b=>{const k=KY(g,b);if(r.checked)delete OFF[k];else OFF[k]=1})}try{localStorage.setItem('off',JSON.stringify(OFF))}catch(x){}const y=scrollY;show(location.hash.slice(1));scrollTo(0,y);return}if(r.type!=='radio')return;SEL[r.name]=+r.value;try{localStorage.setItem('sel',JSON.stringify(SEL))}catch(x){}const y=scrollY;show(location.hash.slice(1));scrollTo(0,y)});
+const LB=document.createElement('div');LB.className='lb';LB.hidden=true;LB.setAttribute('role','dialog');LB.setAttribute('aria-modal','true');LB.innerHTML='<button type="button" class="lb-x" aria-label="Zavřít">×</button><button type="button" class="lb-p" aria-label="Předchozí">‹</button><img alt=""><button type="button" class="lb-n" aria-label="Další">›</button><div class="lb-c"></div>';document.body.append(LB);
+let LBL=[],LBI=0;const lbShow=()=>{LB.querySelector('img').src=LBL[LBI];LB.querySelector('.lb-c').textContent=LBL.length>1?(LBI+1)+' / '+LBL.length:'';LB.querySelector('.lb-p').hidden=LB.querySelector('.lb-n').hidden=LBL.length<2};
+const lbOpen=(list,i)=>{LBL=list;LBI=i;lbShow();LB.hidden=false;document.documentElement.style.overflow='hidden';LB.querySelector('.lb-x').focus()};
+const lbClose=()=>{LB.hidden=true;document.documentElement.style.overflow=''};
+LB.addEventListener('click',e=>{if(e.target.closest('.lb-p')){LBI=(LBI-1+LBL.length)%LBL.length;lbShow()}else if(e.target.closest('.lb-n')){LBI=(LBI+1)%LBL.length;lbShow()}else if(e.target.tagName!=='IMG')lbClose()});
+document.addEventListener('keydown',e=>{if(LB.hidden)return;if(e.key==='Escape')lbClose();if(e.key==='ArrowLeft'){LBI=(LBI-1+LBL.length)%LBL.length;lbShow()}if(e.key==='ArrowRight'){LBI=(LBI+1)%LBL.length;lbShow()}});
+main.addEventListener('click',e=>{const b=e.target.closest('.gal button'),p=e.target.closest('.pic.photo');if(!b&&!p)return;const it=(b||p).closest('.item'),bs=[...it.querySelectorAll('.gal button')],list=bs.length?bs.map(x=>x.dataset.src):[it.querySelector('.pic img').getAttribute('src')];let i=0;if(b){i=bs.indexOf(b);it.querySelector('.pic img').src=b.dataset.src;for(const x of bs)x.setAttribute('aria-pressed',x===b)}else if(bs.length){i=Math.max(0,bs.findIndex(x=>x.getAttribute('aria-pressed')==='true'))}lbOpen(list,i)});
+main.addEventListener('toggle',e=>{const d=e.target;if(d.dataset&&d.dataset.o)OPEN[d.dataset.o]=d.open},true);
+main.addEventListener('click',e=>{if(e.target.matches('summary input'))e.stopPropagation()});
+const NAMES=Object.fromEntries(TABS);
+function show(id){
+ show_(id);
+ if(document.body.classList.contains('home'))return;
+ const ttl=NAMES[id]||NAMES[V[0].id];
+ main.insertAdjacentHTML('afterbegin',`<div class="backbar"><div class="in"><a class="back" href="#uvod" aria-label="Zpět na menu" title="Zpět na menu"><span class="ar"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></span></a><span class="ttl">${esc(ttl)}</span></div></div>`);
+ main.insertAdjacentHTML('beforeend',`<div class="backend"><a class="back" href="#uvod" aria-label="Zpět na menu" title="Zpět na menu"><span class="ar"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></span></a></div>`);
+}
+function go(){
+ const run=()=>{main.classList.remove('anim');show(location.hash.slice(1));scrollTo(0,0);void main.offsetWidth;main.classList.add('anim')};
+ if(document.startViewTransition&&!matchMedia('(prefers-reduced-motion: reduce)').matches)document.startViewTransition(run);else run();
+}
+addEventListener('hashchange',go);
+show(location.hash.slice(1));main.classList.add('anim');
+}
+</script>
+</body>
+</html>
